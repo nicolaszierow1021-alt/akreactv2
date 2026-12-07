@@ -3,8 +3,8 @@ import { Footer } from "@/components/Footer";
 import { ShieldAlert } from "lucide-react";
 
 export const metadata = {
-  title: "DMCA - AKDESCARGAS",
-  description: "Política de derechos de autor y notificaciones de DMCA de AKDESCARGAS.",
+  title: "DMCA - ZiroApk",
+  description: "Política de derechos de autor y notificaciones de DMCA de ZiroApk.",
   alternates: {
     canonical: "/dmca",
   },
@@ -21,7 +21,7 @@ export default function DmcaPage() {
         
         <div className="prose prose-slate dark:prose-invert max-w-none text-[15px] md:text-base leading-relaxed text-slate-700 dark:text-slate-300">
           <p className="mb-4">
-            En <strong>AKDESCARGAS</strong> respetamos la propiedad intelectual de los creadores de contenido y desarrolladores. Si eres el propietario legítimo de los derechos de autor de algún material publicado en nuestro portal, o eres un representante legal autorizado, y deseas solicitar la retirada del mismo, puedes enviar una notificación por escrito siguiendo las instrucciones detalladas a continuación.
+            En <strong>ZiroApk</strong> respetamos la propiedad intelectual de los creadores de contenido y desarrolladores. Si eres el propietario legítimo de los derechos de autor de algún material publicado en nuestro portal, o eres un representante legal autorizado, y deseas solicitar la retirada del mismo, puedes enviar una notificación por escrito siguiendo las instrucciones detalladas a continuación.
           </p>
 
           <h2 className="text-xl font-bold mt-8 mb-3 text-slate-900 dark:text-white">1. Cómo presentar una reclamación por infracción</h2>
@@ -50,8 +50,8 @@ export default function DmcaPage() {
             Por favor, envía todas las reclamaciones oficiales de derechos de autor y notificaciones de DMCA directamente a nuestro correo de soporte:
           </p>
           <div className="bg-slate-50 dark:bg-[#0f172a]/30 border border-slate-200/50 dark:border-white/5 p-4 rounded-xl w-fit font-mono text-sm mb-4">
-            <a href="mailto:soporte@akdescargas.store" className="text-[#DC2626] font-bold hover:underline">
-              soporte@akdescargas.store
+            <a href="mailto:soporte@ziroapk.online" className="text-[#DC2626] font-bold hover:underline">
+              soporte@ziroapk.online
             </a>
           </div>
 

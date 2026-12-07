@@ -23,7 +23,7 @@ export function Footer() {
               </p>
               {isSeoExpanded && (
                 <p className="border-t border-slate-200/30 dark:border-white/5 pt-3">
-                  En <strong>AKDESCARGAS</strong> nos esforzamos por ser tu fuente de confianza para descargar <strong>APK gratis</strong> y <strong>APK MOD</strong> de forma totalmente segura. Nuestro catálogo incluye los mejores <strong>juegos hackeados</strong> con dinero ilimitado, aplicaciones premium desbloqueadas sin anuncios y herramientas optimizadas para tu móvil Android. Cada archivo es analizado meticulosamente para garantizar descargas libres de virus o malware. Si buscas las últimas versiones de tus redes sociales favoritas, editores de video premium o juegos de estrategia populares, aquí encontrarás guías de instalación y enlaces rápidos y estables. Explora y descarga de forma fácil y segura.
+                  En <strong>ZiroApk</strong> nos esforzamos por ser tu fuente de confianza para descargar <strong>APK gratis</strong> y <strong>APK MOD</strong> de forma totalmente segura. Nuestro catálogo incluye los mejores <strong>juegos hackeados</strong> con dinero ilimitado, aplicaciones premium desbloqueadas sin anuncios y herramientas optimizadas para tu móvil Android. Cada archivo es analizado meticulosamente para garantizar descargas libres de virus o malware. Si buscas las últimas versiones de tus redes sociales favoritas, editores de video premium o juegos de estrategia populares, aquí encontrarás guías de instalación y enlaces rápidos y estables. Explora y descarga de forma fácil y segura.
                 </p>
               )}
             </div>
@@ -90,7 +90,7 @@ export function Footer() {
             <div className="flex items-center gap-3">
               <img src="/logo.png" alt="Logo" className="w-8 h-8 object-contain drop-shadow-md" />
               <p className="text-[13px] text-gray-500 dark:text-slate-400">
-                Todos los derechos reservados por <span className="font-bold text-gray-800 dark:text-slate-200 uppercase">AKDESCARGAS.STORE</span>
+                Todos los derechos reservados por <span className="font-bold text-gray-800 dark:text-slate-200 uppercase">ZIROAPK.ONLINE</span>
               </p>
             </div>
 

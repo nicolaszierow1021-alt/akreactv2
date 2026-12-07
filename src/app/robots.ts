@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://akdescargas.store";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ziroapk.online";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -10,7 +10,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/adminbotpanel", "/adminbotpanel/", "/api/"],
+        disallow: ["/ziropanel", "/ziropanel/", "/api/"],
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,

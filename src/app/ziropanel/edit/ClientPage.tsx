@@ -39,16 +39,16 @@ function EditAppContent() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gray-50 dark:bg-[#0a0f1c] flex items-center justify-center">
-        <Loader2 className="w-8 h-8 text-[#DC2626] animate-spin" />
+      <div className="min-h-screen bg-[#050914] flex items-center justify-center">
+        <Loader2 className="w-8 h-8 text-red-500 animate-spin" />
       </div>
     );
   }
 
   if (error || !appData) {
     return (
-      <div className="min-h-screen bg-gray-50 dark:bg-[#0a0f1c] flex items-center justify-center">
-        <p className="text-red-500 font-medium">{error}</p>
+      <div className="min-h-screen bg-[#050914] flex items-center justify-center">
+        <p className="text-red-400 font-medium">{error}</p>
       </div>
     );
   }
@@ -59,8 +59,8 @@ function EditAppContent() {
 export default function ClientEditAppPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen bg-gray-50 dark:bg-[#0a0f1c] flex items-center justify-center">
-        <Loader2 className="w-8 h-8 text-[#DC2626] animate-spin" />
+      <div className="min-h-screen bg-[#050914] flex items-center justify-center">
+        <Loader2 className="w-8 h-8 text-red-500 animate-spin" />
       </div>
     }>
       <EditAppContent />

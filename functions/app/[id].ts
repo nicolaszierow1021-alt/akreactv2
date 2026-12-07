@@ -22,7 +22,7 @@ export async function onRequest(context: any) {
 
       if (app) {
         const isGame = app.category === 'Juegos';
-        const seoTitle = `${app.title} ${app.modType ? `- ${app.modType} ` : ''}(v${app.version || '1.0'}) APK - AKDESCARGAS`;
+        const seoTitle = `${app.title} ${app.modType ? `- ${app.modType} ` : ''}(v${app.version || '1.0'}) APK - ZiroApk`;
         const seoDesc = app.description ? app.description.substring(0, 150).replace(/"/g, '&quot;') + '...' : `Descarga ${app.title} APK gratis.`;
         
         html = html.replace(/<title>.*<\/title>/i, `<title>${seoTitle}</title>`);

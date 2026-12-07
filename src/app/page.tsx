@@ -11,12 +11,12 @@ import { Loader2, TrendingUp, ThumbsUp, Sparkles, Star } from "lucide-react";
 import { getFeaturedApps, getRecentApps, getAppsByCategory, getAppsExcludingCategory } from "@/lib/db";
 import { Footer } from "@/components/Footer";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://akdescargas.store";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ziroapk.online";
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "AKDESCARGAS",
+  name: "ZiroApk",
   url: SITE_URL,
   description:
     "Descarga APK de juegos y aplicaciones Android gratis. Versiones MOD, Premium desbloqueado, sin anuncios y siempre actualizadas.",

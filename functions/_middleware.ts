@@ -4,13 +4,11 @@ export const onRequest = async (context: any) => {
   const hostname = url.hostname;
 
   const incorrectDomains = [
-    'akdescargass.store',
-    'www.akdescargass.store',
-    'www.akdescargas.store'
+    'www.ziroapk.online'
   ];
 
   if (incorrectDomains.includes(hostname)) {
-    url.hostname = 'akdescargas.store';
+    url.hostname = 'ziroapk.online';
     url.port = ''; // Clean port just in case
     url.protocol = 'https:';
 

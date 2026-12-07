@@ -4,7 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Home, AlertCircle } from "lucide-react";
 
 export const metadata = {
-  title: "Página no encontrada - AKDESCARGAS",
+  title: "Página no encontrada - ZiroApk",
   description: "La página que buscas no existe o ha sido movida.",
 };
 

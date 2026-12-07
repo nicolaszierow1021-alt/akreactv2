@@ -7,7 +7,6 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ExpandableDescription } from "@/components/ExpandableDescription";
 import {
-  CheckCircle2,
   HardDrive,
   Star,
   UserPlus,
@@ -175,20 +174,21 @@ export default function ClientAppDetail({ id }: { id: string }) {
                 </div>
 
                 <div className="mt-5 md:mt-6 flex flex-wrap items-center justify-start gap-3">
-                  <div className="flex items-center gap-1.5 md:gap-2">
-                    <span className="flex items-center gap-1 bg-green-50 dark:bg-green-900/20 text-green-600 dark:text-green-400 px-2.5 md:px-3 py-1.5 md:py-2 rounded-full text-[11px] md:text-[12px] font-bold border border-green-100 dark:border-green-500/20">
-                      <CheckCircle2 className="w-3 h-3 md:w-3.5 md:h-3.5" /> Verificado
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[12px] font-bold bg-emerald-500/10 dark:bg-emerald-500/12 text-emerald-700 dark:text-emerald-400 border border-emerald-500/25">
+                      <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
+                      <span>Verificado</span>
                     </span>
-                    <span className="bg-purple-50 dark:bg-purple-900/20 text-purple-600 dark:text-purple-400 px-2.5 md:px-3 py-1.5 md:py-2 rounded-full text-[11px] md:text-[12px] font-bold border border-purple-100 dark:border-purple-500/20">
+                    <span className="inline-flex items-center px-3 py-1.5 rounded-full text-[12px] font-bold font-mono bg-gray-100 dark:bg-white/[0.06] text-gray-800 dark:text-slate-200 border border-gray-200/80 dark:border-white/12">
                       v{appData.version}
                     </span>
                   </div>
 
-                  <div className="flex items-center gap-3 md:gap-4">
-                    <a href="#download" className="flex items-center justify-center bg-[#DC2626] hover:bg-red-600 text-white px-8 md:px-10 h-[36px] md:h-[40px] rounded-full font-bold text-[15px] md:text-[16px] shadow-sm active:scale-95 transition-all outline-none cursor-pointer">
+                  <div className="flex items-center gap-2.5 md:gap-3">
+                    <a href="#download" className="flex items-center justify-center bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white px-7 md:px-9 h-[38px] md:h-[42px] rounded-full font-bold text-[14px] md:text-[15px] shadow-md shadow-red-600/20 active:scale-95 transition-all outline-none cursor-pointer">
                       Obtener
                     </a>
-                    <a href="https://t.me/+e4Wx4s_d0ag1MjQx" target="_blank" rel="noopener noreferrer" className="flex items-center bg-[#0088cc] hover:bg-[#0077b3] text-white pl-1.5 pr-4 h-[36px] md:h-[40px] rounded-full font-black text-[13px] md:text-[14px] shadow-sm active:scale-95 transition-all outline-none gap-2 cursor-pointer uppercase tracking-wider">
+                    <a href="https://t.me/+e4Wx4s_d0ag1MjQx" target="_blank" rel="noopener noreferrer" className="flex items-center bg-[#0088cc] hover:bg-[#0077b3] text-white pl-1.5 pr-4 h-[38px] md:h-[42px] rounded-full font-black text-[12px] md:text-[13px] shadow-md shadow-[#0088cc]/20 active:scale-95 transition-all outline-none gap-2 cursor-pointer uppercase tracking-wider">
                       <div className="w-6 h-6 md:w-7 md:h-7 bg-white rounded-full flex items-center justify-center shrink-0">
                         <svg className="w-3.5 h-3.5 md:w-4 md:h-4 text-[#0088cc] ml-[-2px]" viewBox="0 0 24 24" fill="currentColor">
                           <path d="M20.665 3.316l-18.06 6.963c-1.335.536-1.328 1.282-.246 1.614l4.636 1.447 10.72-6.758c.505-.308.97-.142.593.193l-8.685 7.842-3.35 10.638c1.173 0 1.547-.53 2.146-1.114l3.14-3.05 6.536 4.828c1.204.664 2.07.322 2.373-1.11l4.298-20.25c.427-1.684-.633-2.443-2.096-1.883z"/>
@@ -200,75 +200,83 @@ export default function ClientAppDetail({ id }: { id: string }) {
                 </div>
               </header>
 
-              <section className="mx-5 lg:mx-0 py-4 md:py-5 px-3 md:px-6 bg-gray-50 dark:bg-slate-800/80 rounded-2xl mt-2 md:mt-4 border border-gray-100 dark:border-white/5">
-                <div className="flex items-stretch gap-4 overflow-x-auto pb-2 md:pb-3 custom-scrollbar">
-                  <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                    <div className="flex items-center justify-center gap-1 text-yellow-400 mb-2 w-full">
-                      <Star className="w-4 h-4 fill-current shrink-0" />
-                      <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">Calif.</span>
-                    </div>
-                    <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">{appData.rating}</p>
-                  </div>
-                  <div className="w-px bg-gray-200 dark:bg-slate-700 shrink-0"></div>
-                  <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                    <div className="flex items-center justify-center gap-1 text-green-400 mb-2 w-full">
-                      <UserPlus className="w-4 h-4 shrink-0" />
-                      <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">Edad</span>
-                    </div>
-                    <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">{appData.ageRating}</p>
-                  </div>
-                  <div className="w-px bg-gray-200 dark:bg-slate-700 shrink-0"></div>
-                  <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                    <div className="flex items-center justify-center gap-1 text-violet-400 mb-2 w-full">
-                      <LayoutGrid className="w-4 h-4 shrink-0" />
-                      <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">Categoría</span>
-                    </div>
-                    <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">{appData.category}</p>
-                  </div>
-                  <div className="w-px bg-gray-200 dark:bg-slate-700 shrink-0"></div>
-                  {appData.modType && (
-                    <>
-                      <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                        <div className="flex items-center justify-center gap-1 text-purple-500 mb-2 w-full">
-                          <Zap className="w-4 h-4 shrink-0" />
-                          <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">MOD</span>
+              <section className="mx-5 lg:mx-0 mt-3 md:mt-4 bg-gray-50/90 dark:bg-[#0f172a]/80 backdrop-blur-md rounded-2xl px-2 py-3.5 md:px-3 md:py-4 border border-gray-200/70 dark:border-white/10 shadow-sm">
+                <div className="flex items-stretch overflow-x-auto no-scrollbar">
+                  {[
+                    {
+                      label: "Calif.",
+                      value: String(appData.rating),
+                      icon: Star,
+                      iconColor: "text-amber-400",
+                      fillIcon: true,
+                    },
+                    {
+                      label: "Edad",
+                      value: appData.ageRating,
+                      icon: UserPlus,
+                      iconColor: "text-emerald-400",
+                    },
+                    {
+                      label: "Categoría",
+                      value: appData.category,
+                      icon: LayoutGrid,
+                      iconColor: "text-violet-400",
+                    },
+                    ...(appData.modType
+                      ? [
+                          {
+                            label: "MOD",
+                            value: appData.modType,
+                            icon: Zap,
+                            iconColor: "text-purple-400",
+                          },
+                        ]
+                      : []),
+                    {
+                      label: "Versión",
+                      value: appData.version,
+                      icon: Hash,
+                      iconColor: "text-rose-400",
+                    },
+                    {
+                      label: "Tamaño",
+                      value: appData.size,
+                      icon: HardDrive,
+                      iconColor: "text-orange-400",
+                    },
+                    {
+                      label: "Creador",
+                      value: appData.publisher,
+                      icon: Users,
+                      iconColor: "text-sky-400",
+                    },
+                    {
+                      label: "Sistema",
+                      value: "ANDROID",
+                      icon: Monitor,
+                      iconColor: "text-red-400",
+                    },
+                  ].map((item, idx) => {
+                    const Icon = item.icon;
+                    return (
+                      <React.Fragment key={item.label}>
+                        {idx > 0 && (
+                          <div className="w-px self-stretch bg-gradient-to-b from-transparent via-gray-200 dark:via-white/10 to-transparent shrink-0" />
+                        )}
+                        <div className="min-w-[92px] flex-1 px-2.5 py-1 rounded-xl flex flex-col items-center justify-center text-center hover:bg-black/[0.02] dark:hover:bg-white/[0.03] transition-colors overflow-hidden">
+                          <div className="flex items-center justify-center gap-1.5 mb-1.5 w-full">
+                            <Icon className={`w-3.5 h-3.5 shrink-0 ${item.iconColor} ${item.fillIcon ? "fill-current" : ""}`} />
+                            <span className="text-[10px] text-gray-400 dark:text-slate-400 font-bold uppercase tracking-wider truncate">
+                              {item.label}
+                            </span>
+                          </div>
+                          <p className="text-[14px] md:text-[15px] font-bold text-gray-900 dark:text-slate-100 leading-tight truncate w-full">
+                            {item.value}
+                          </p>
                         </div>
-                        <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">{appData.modType}</p>
-                      </div>
-                      <div className="w-px bg-gray-200 dark:bg-slate-700 shrink-0"></div>
-                    </>
-                  )}
-                  <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                    <div className="flex items-center justify-center gap-1 text-red-400 mb-2 w-full">
-                      <Hash className="w-4 h-4 shrink-0" />
-                      <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">Versión</span>
-                    </div>
-                    <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">{appData.version}</p>
-                  </div>
-                  <div className="w-px bg-gray-200 dark:bg-slate-700 shrink-0"></div>
-                  <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                    <div className="flex items-center justify-center gap-1 text-orange-400 mb-2 w-full">
-                      <HardDrive className="w-4 h-4 shrink-0" />
-                      <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">Tamaño</span>
-                    </div>
-                    <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">{appData.size}</p>
-                  </div>
-                  <div className="w-px bg-gray-200 dark:bg-slate-700 shrink-0"></div>
-                  <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                    <div className="flex items-center justify-center gap-1 text-red-500 mb-2 w-full">
-                      <Users className="w-4 h-4 shrink-0" />
-                      <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">Creador</span>
-                    </div>
-                    <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">{appData.publisher}</p>
-                  </div>
-                  <div className="w-px bg-gray-200 dark:bg-slate-700 shrink-0"></div>
-                  <div className="w-[125px] min-w-[125px] max-w-[125px] px-1 shrink-0 flex flex-col items-center justify-start text-center overflow-hidden">
-                    <div className="flex items-center justify-center gap-1 text-red-500 mb-2 w-full">
-                      <Monitor className="w-4 h-4 shrink-0" />
-                      <span className="text-[10px] text-gray-400 dark:text-slate-500 font-bold uppercase truncate">Sistema</span>
-                    </div>
-                    <p className="text-[15px] font-bold text-gray-800 dark:text-slate-200 leading-tight truncate w-full mt-auto">ANDROID</p>
-                  </div>
+                      </React.Fragment>
+                    );
+                  })}
                 </div>
               </section>
 

@@ -69,7 +69,7 @@ export function Header() {
                 className="hidden md:flex items-center focus:outline-none rounded-full shrink-0"
               >
                 <span className="font-black text-[17px] md:text-[18px] tracking-tight bg-gradient-to-r from-red-600 to-violet-600 bg-clip-text text-transparent select-none">
-                  AKDESCARGAS
+                  ZiroApk
                 </span>
               </Link>
             </div>
@@ -80,7 +80,7 @@ export function Header() {
               className="md:hidden absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 focus:outline-none rounded-full"
             >
               <span className="font-black text-[17px] tracking-tight bg-gradient-to-r from-red-600 to-violet-600 bg-clip-text text-transparent select-none">
-                AKDESCARGAS
+                ZiroApk
               </span>
             </Link>
 
@@ -182,7 +182,7 @@ export function Header() {
                 <span>NUEVO</span>
               </div>
               <span>
-                <strong>¡Bienvenidos a AKDESCARGAS!</strong> Estamos subiendo juegos y apps actualizadas <strong>todos los días</strong>.
+                <strong>¡Bienvenidos a ZiroApk!</strong> Estamos subiendo juegos y apps actualizadas <strong>todos los días</strong>.
               </span>
             </div>
             <button 
@@ -215,7 +215,7 @@ export function Header() {
       >
         <div className="px-5 py-4 border-b border-gray-100 dark:border-white/10 flex items-center justify-between">
           <span className="font-black text-xl tracking-tight bg-gradient-to-r from-red-600 to-violet-600 bg-clip-text text-transparent">
-            AKDESCARGAS
+            ZiroApk
           </span>
           <button
             onClick={() => setIsMobileMenuOpen(false)}

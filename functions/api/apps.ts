@@ -73,3 +73,36 @@ export async function onRequestPost(context: any) {
     return new Response(JSON.stringify({ error: error.message || "Error al crear la app" }), { status: 400, headers: { 'content-type': 'application/json' } });
   }
 }
+
+export async function onRequestDelete(context: any) {
+  const { request, env } = context;
+  if (!isAuthorized(request)) {
+    return new Response(JSON.stringify({ error: "No autorizado" }), { status: 401, headers: { 'content-type': 'application/json' } });
+  }
+
+  try {
+    const supabaseUrl = env.NEXT_PUBLIC_SUPABASE_URL;
+    const supabaseKey = env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+
+    if (!supabaseUrl || !supabaseKey) {
+      return new Response(JSON.stringify({ error: "Faltan variables de entorno de Supabase" }), { status: 500, headers: { 'content-type': 'application/json' } });
+    }
+
+    const res = await fetch(`${supabaseUrl}/rest/v1/apps?id=not.is.null`, {
+      method: 'DELETE',
+      headers: {
+        'apikey': supabaseKey,
+        'Authorization': `Bearer ${supabaseKey}`,
+      }
+    });
+
+    if (!res.ok) {
+      const errText = await res.text();
+      throw new Error(errText || 'Error al vaciar el catálogo en Supabase');
+    }
+
+    return new Response(JSON.stringify({ success: true }), { headers: { 'content-type': 'application/json' } });
+  } catch (error: any) {
+    return new Response(JSON.stringify({ error: error.message || "Error al eliminar todo el catálogo" }), { status: 500, headers: { 'content-type': 'application/json' } });
+  }
+}

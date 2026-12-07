@@ -3,8 +3,8 @@ import { Footer } from "@/components/Footer";
 import { Mail, MessageCircle, Send } from "lucide-react";
 
 export const metadata = {
-  title: "Contacto - AKDESCARGAS",
-  description: "Ponte en contacto con el equipo de AKDESCARGAS.",
+  title: "Contacto - ZiroApk",
+  description: "Ponte en contacto con el equipo de ZiroApk.",
   alternates: {
     canonical: "/contacto",
   },
@@ -30,10 +30,10 @@ export default function ContactoPage() {
               <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-1">Correo Electrónico</h3>
               <p className="text-sm text-slate-500 dark:text-slate-400 mb-3">Soporte general y propuestas comerciales.</p>
               <a 
-                href="mailto:soporte@akdescargas.store" 
+                href="mailto:soporte@ziroapk.online" 
                 className="text-sm font-bold text-[#DC2626] hover:underline transition-colors"
               >
-                soporte@akdescargas.store
+                soporte@ziroapk.online
               </a>
             </div>
           </div>
@@ -52,7 +52,7 @@ export default function ContactoPage() {
               <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-1">Soporte Telegram</h3>
               <p className="text-sm text-slate-500 dark:text-slate-400 mb-3">Chat de soporte rápido y actualizaciones del canal.</p>
               <span className="text-sm font-bold text-[#00A2FF] group-hover:underline transition-colors">
-                @akdescargas
+                @ziroapk
               </span>
             </div>
           </a>

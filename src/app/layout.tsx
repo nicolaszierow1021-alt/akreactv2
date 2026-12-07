@@ -9,8 +9,8 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://akdescargas.store";
-const SITE_NAME = "AKDESCARGAS";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ziroapk.online";
+const SITE_NAME = "ZiroApk";
 const SITE_DESCRIPTION =
   "Descarga APK de juegos y aplicaciones Android gratis. Versiones MOD, Premium desbloqueado, sin anuncios y siempre actualizadas.";
 
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "mod apk",
     "juegos mod android",
     "apps mod",
-    "akdescargas",
+    "ziroapk",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} - Descargar APK Juegos y Apps Android`,
     description: SITE_DESCRIPTION,
     images: [`${SITE_URL}/og-image.png`],
-    creator: "@akdescargas",
+    creator: "@ziroapk",
   },
   alternates: {
     canonical: SITE_URL,

@@ -2,7 +2,7 @@ import * as React from "react";
 import { getAppBySlug, getRecentApps } from "@/lib/db";
 import ClientAppDetail from "./ClientPage";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://akdescargas.store";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ziroapk.online";
 
 export async function generateMetadata({
   params,
@@ -13,7 +13,7 @@ export async function generateMetadata({
   const app = await getAppBySlug(id);
   if (!app) return {};
 
-  const title = `${app.title} ${app.modType ? `MOD (${app.modType})` : ""} v${app.version} APK | AKDESCARGAS`;
+  const title = `${app.title} ${app.modType ? `MOD (${app.modType})` : ""} v${app.version} APK | ZiroApk`;
   const description = `Descarga ${app.title} ${app.modType ? `MOD ${app.modType}` : ""} v${app.version} para Android. ${app.description.slice(0, 120)}...`;
   const url = `${SITE_URL}/app/${id}`;
   const image = app.bannerUrl || app.iconUrl || `${SITE_URL}/og-image.png`;
@@ -40,7 +40,7 @@ export async function generateMetadata({
       url,
       title,
       description,
-      siteName: "AKDESCARGAS",
+      siteName: "ZiroApk",
       images: [{ url: image, width: 1200, height: 630, alt: app.title }],
     },
     twitter: {

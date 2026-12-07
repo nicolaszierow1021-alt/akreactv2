@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
 export const metadata = {
-  title: "Términos y Condiciones - AKDESCARGAS",
+  title: "Términos y Condiciones - ZiroApk",
   description: "Términos y condiciones de uso.",
   alternates: {
     canonical: "/terminos",
@@ -17,7 +17,7 @@ export default function TerminosPage() {
         <h1 className="text-3xl md:text-4xl font-black text-slate-900 dark:text-white mb-6">Términos y Condiciones</h1>
         <div className="prose prose-slate dark:prose-invert max-w-none text-[15px] md:text-base leading-relaxed text-slate-700 dark:text-slate-300">
           <p className="mb-4">
-            Al utilizar AKDESCARGAS, aceptas cumplir con los siguientes términos y condiciones de uso. Te recomendamos leerlos cuidadosamente.
+            Al utilizar ZiroApk, aceptas cumplir con los siguientes términos y condiciones de uso. Te recomendamos leerlos cuidadosamente.
           </p>
           
           <h2 className="text-xl font-bold mt-8 mb-3 text-slate-900 dark:text-white">1. Uso del Contenido</h2>
@@ -27,7 +27,7 @@ export default function TerminosPage() {
           
           <h2 className="text-xl font-bold mt-8 mb-3 text-slate-900 dark:text-white">2. Propiedad Intelectual</h2>
           <p className="mb-4">
-            Todos los derechos de las aplicaciones, juegos y logotipos mostrados pertenecen a sus respectivos desarrolladores y empresas. AKDESCARGAS no se atribuye la propiedad de dicho software.
+            Todos los derechos de las aplicaciones, juegos y logotipos mostrados pertenecen a sus respectivos desarrolladores y empresas. ZiroApk no se atribuye la propiedad de dicho software.
           </p>
           
           <h2 className="text-xl font-bold mt-8 mb-3 text-slate-900 dark:text-white">3. Responsabilidad del Usuario</h2>

@@ -534,7 +534,7 @@ export function DownloadClient({ app, downloadLink }: DownloadClientProps) {
                 ></path>
               </svg>
               <span className="text-[10px] md:text-xs">
-                AKDESCARGAS garantiza la seguridad de todos los archivos.
+                ZiroApk garantiza la seguridad de todos los archivos.
               </span>
             </div>
           </div>

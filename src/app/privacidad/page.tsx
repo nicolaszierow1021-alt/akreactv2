@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
 export const metadata = {
-  title: "Política de Privacidad - AKDESCARGAS",
+  title: "Política de Privacidad - ZiroApk",
   description: "Nuestra política de privacidad.",
   alternates: {
     canonical: "/privacidad",
@@ -17,7 +17,7 @@ export default function PrivacidadPage() {
         <h1 className="text-3xl md:text-4xl font-black text-slate-900 dark:text-white mb-6">Política de Privacidad</h1>
         <div className="prose prose-slate dark:prose-invert max-w-none text-[15px] md:text-base leading-relaxed text-slate-700 dark:text-slate-300">
           <p className="mb-4">
-            En AKDESCARGAS valoramos tu privacidad. Esta política explica cómo recopilamos, usamos y protegemos tu información cuando utilizas nuestro sitio web.
+            En ZiroApk valoramos tu privacidad. Esta política explica cómo recopilamos, usamos y protegemos tu información cuando utilizas nuestro sitio web.
           </p>
           
           <h2 className="text-xl font-bold mt-8 mb-3 text-slate-900 dark:text-white">1. Información que Recopilamos</h2>
