@@ -21,6 +21,7 @@ import {
   Info,
   CheckCircle2,
   Circle,
+  Wand2,
 } from "lucide-react";
 
 interface DownloadLink {
@@ -65,6 +66,9 @@ export function AppForm({ initialData, isEditing = false }: AppFormProps) {
   const [telegramMessage, setTelegramMessage] = useState("");
   const [copiedTelegram, setCopiedTelegram] = useState(false);
   const [screenshotInput, setScreenshotInput] = useState("");
+  const [scrapeUrl, setScrapeUrl] = useState("");
+  const [scraping, setScraping] = useState(false);
+  const [scrapeStatus, setScrapeStatus] = useState<{ type: "ok" | "err"; msg: string } | null>(null);
 
   const gameSubcategories = [
     "Acción",
@@ -135,6 +139,49 @@ export function AppForm({ initialData, isEditing = false }: AppFormProps) {
 
   function getToken() {
     return localStorage.getItem("admin_token") || "";
+  }
+
+  async function handleScrape() {
+    const url = scrapeUrl.trim();
+    if (!url) return;
+    setScraping(true);
+    setScrapeStatus(null);
+    try {
+      const res = await fetch("/api/scrape", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${getToken()}`,
+        },
+        body: JSON.stringify({ url }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || "No se pudo importar la URL");
+      }
+
+      setForm((prev) => ({
+        ...prev,
+        title: data.title || prev.title,
+        id: isEditing ? prev.id : generateSlug(data.title || prev.title),
+        publisher: data.publisher || prev.publisher,
+        category: data.category || prev.category,
+        subcategory: data.subcategory || prev.subcategory,
+        description: data.description || prev.description,
+        version: data.version || prev.version,
+        size: data.size || prev.size,
+        rating: data.rating ?? prev.rating,
+        modType: data.modType ?? prev.modType,
+        badgeType: data.badgeType ?? prev.badgeType,
+        iconUrl: data.iconUrl || prev.iconUrl,
+        screenshots: Array.isArray(data.screenshots) && data.screenshots.length > 0 ? data.screenshots : prev.screenshots,
+        downloadLinks: Array.isArray(data.downloadLinks) && data.downloadLinks.length > 0 ? data.downloadLinks : prev.downloadLinks,
+      }));
+      setScrapeStatus({ type: "ok", msg: "Datos y enlace directo importados correctamente." });
+    } catch (err: any) {
+      setScrapeStatus({ type: "err", msg: err.message || "Error al importar" });
+    }
+    setScraping(false);
   }
 
   function generateSlug(title: string) {
@@ -430,6 +477,61 @@ export function AppForm({ initialData, isEditing = false }: AppFormProps) {
         <div className="flex flex-col lg:flex-row gap-7 items-start">
           {/* ─── LEFT: FORM SECTIONS ─────────────────── */}
           <form onSubmit={handleSubmit} className="flex-1 min-w-0 w-full space-y-6">
+            {/* 0. SCRAPER IMPORT */}
+            <section className="bg-gradient-to-r from-red-600/10 via-[#0a0f1c]/95 to-violet-600/10 rounded-2xl p-5 border border-white/15 shadow-xl">
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-red-500/20 to-violet-500/20 border border-white/10 flex items-center justify-center text-red-400 shrink-0">
+                  <Wand2 className="w-4 h-4" />
+                </div>
+                <div>
+                  <h2 className="text-sm font-bold text-white">
+                    Importar automáticamente desde URL
+                  </h2>
+                  <p className="text-xs text-slate-400">
+                    Pega un enlace de <span className="text-slate-200 font-medium">androforever.com</span> o <span className="text-slate-200 font-medium">adescargar.net</span> para rellenar todo y obtener el enlace directo
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-2.5">
+                <input
+                  type="url"
+                  value={scrapeUrl}
+                  onChange={(e) => setScrapeUrl(e.target.value)}
+                  placeholder="https://androforever.com/waze-premium-apk/ o https://adescargar.net/kawaii-anime-apk/"
+                  className={`${inputClass} flex-1`}
+                />
+                <button
+                  type="button"
+                  onClick={handleScrape}
+                  disabled={scraping || !scrapeUrl.trim()}
+                  className="bg-gradient-to-r from-red-600 to-violet-600 hover:from-red-500 hover:to-violet-500 disabled:opacity-40 disabled:cursor-not-allowed text-white px-5 py-3 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-2 shrink-0 cursor-pointer shadow-md shadow-red-600/20"
+                >
+                  {scraping ? (
+                    <>
+                      <Loader2 className="w-4 h-4 animate-spin" />
+                      Importando...
+                    </>
+                  ) : (
+                    <>
+                      <Wand2 className="w-4 h-4" />
+                      Importar datos
+                    </>
+                  )}
+                </button>
+              </div>
+
+              {scrapeStatus && (
+                <p
+                  className={`mt-2.5 text-xs font-medium ${
+                    scrapeStatus.type === "ok" ? "text-emerald-400" : "text-red-400"
+                  }`}
+                >
+                  {scrapeStatus.msg}
+                </p>
+              )}
+            </section>
+
             {/* 1. BASIC INFO */}
             <section
               id="sec-info"
