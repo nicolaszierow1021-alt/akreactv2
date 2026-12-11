@@ -87,7 +87,16 @@ export default function RootLayout({
         {/* Preconnect for performance */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <Script src="https://pl30226645.effectivecpmnetwork.com/ec/3f/b0/ec3fb09186ab520498e7ed6e1eef4b0a.js" strategy="afterInteractive" />
+        <Script
+          data-cfasync="false"
+          src="https://accountut.com/1/0a40224274ebaf2279a5637257117300"
+          strategy="afterInteractive"
+        />
+        <Script
+          data-cfasync="false"
+          src="https://bellnewyork.org/14/ed43b01f1aec950d797e3a78994707c0"
+          strategy="afterInteractive"
+        />
       </head>
       <body
         className={`${inter.variable} font-sans min-h-screen bg-gray-50/50 dark:bg-[#0a0f1c] text-slate-900 dark:text-slate-100 antialiased selection:bg-red-500 selection:text-white flex flex-col`}
